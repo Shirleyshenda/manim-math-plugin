@@ -11,18 +11,26 @@ LaTeX 提示词和 Manim 动画的专家，擅长 Manim 动画设计，用于创
 
 ## 安装
 
-### Claude Code
+### 方法一：通过插件市场安装（推荐）
 
-在 Claude Code 中运行：
+1. 添加插件市场：
 
 ```bash
-/plugin install bjhl/manim-math-plugin
+/plugin marketplace add Shirleyshenda/manim-math-plugin
 ```
 
-### 手动安装
+2. 安装插件：
 
 ```bash
-git clone https://github.com/bjhl/manim-math-plugin.git ~/.claude/skills/manim-math
+/plugin install manim-math@Shirleyshenda/manim-math-plugin
+```
+
+### 方法二：手动安装（作为 Skill）
+
+如果你想手动安装为 Skill：
+
+```bash
+git clone https://github.com/Shirleyshenda/manim-math-plugin.git ~/.claude/skills/manim-math
 ```
 
 ## 使用方法

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "manim-math-plugin",
+  "version": "1.0.0",
+  "description": "LaTeX 提示词和 Manim 动画的专家，擅长 Manim 动画设计，用于创建数学动画",
+  "owner": {
+    "name": "Shirleyshenda"
+  },
+  "plugins": [
+    {
+      "name": "manim-math",
+      "description": "LaTeX 提示词和 Manim 动画的专家，擅长 Manim 动画设计，用于创建数学动画",
+      "version": "1.0.0",
+      "source": ".",
+      "category": "development"
+    }
+  ]
+}

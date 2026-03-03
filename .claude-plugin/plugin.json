@@ -1,0 +1,19 @@
+{
+  "name": "manim-math",
+  "version": "1.0.0",
+  "description": "LaTeX 提示词和 Manim 动画的专家，擅长 Manim 动画设计，用于创建数学动画",
+  "author": {
+    "name": "Shirleyshenda"
+  },
+  "repository": {
+    "url": "https://github.com/Shirleyshenda/manim-math-plugin"
+  },
+  "license": "MIT",
+  "keywords": [
+    "manim",
+    "latex",
+    "math",
+    "animation",
+    "mathematics"
+  ]
+}
