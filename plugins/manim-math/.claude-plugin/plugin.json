@@ -5,9 +5,7 @@
   "author": {
     "name": "Shirleyshenda"
   },
-  "repository": {
-    "url": "https://github.com/Shirleyshenda/manim-math-plugin"
-  },
+  "repository": "https://github.com/Shirleyshenda/manim-math-plugin",
   "license": "MIT",
   "keywords": [
     "manim",
