@@ -11,7 +11,7 @@
       "name": "manim-math",
       "description": "LaTeX 提示词和 Manim 动画的专家，擅长 Manim 动画设计，用于创建数学动画",
       "version": "1.0.0",
-      "source": ".",
+      "source": "./plugins/manim-math",
       "category": "development"
     }
   ]
